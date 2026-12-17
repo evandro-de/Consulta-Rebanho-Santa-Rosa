@@ -8,5 +8,10 @@
     "version": "2026-12-17T10:30:18.863Z",
     "label": "17/12/2026 07:30",
     "url": "sanidade_data.txt"
+  },
+  "lancamentos": {
+    "version": "2026-12-17T19:34:15.852Z",
+    "label": "17/12/2026 16:34",
+    "url": "lancamentos_data.txt"
   }
 }
