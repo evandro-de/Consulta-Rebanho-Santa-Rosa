@@ -1,17 +1,12 @@
 {
   "animais": {
-    "version": "2026-12-17T19:16:11.808Z",
-    "label": "17/12/2026 16:16",
+    "version": "2026-12-18T10:46:09.955Z",
+    "label": "18/12/2026 07:46",
     "url": "animais_data.txt"
   },
   "sanidade": {
-    "version": "2026-12-17T10:30:18.863Z",
-    "label": "17/12/2026 07:30",
+    "version": "2026-12-18T10:46:09.955Z",
+    "label": "18/12/2026 07:46",
     "url": "sanidade_data.txt"
-  },
-  "lancamentos": {
-    "version": "2026-12-18T12:58:02.795Z",
-    "label": "18/12/2026 09:58",
-    "url": "lancamentos_data.txt"
   }
 }
