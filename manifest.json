@@ -1,12 +1,12 @@
 {
   "animais": {
-    "version": "2026-12-23T10:28:08.250Z",
-    "label": "23/12/2026 07:28",
+    "version": "2026-12-28T10:58:49.492Z",
+    "label": "28/12/2026 07:58",
     "url": "animais_data.txt"
   },
   "sanidade": {
-    "version": "2026-12-23T10:28:08.250Z",
-    "label": "23/12/2026 07:28",
+    "version": "2026-12-28T10:58:49.492Z",
+    "label": "28/12/2026 07:58",
     "url": "sanidade_data.txt"
   }
 }
